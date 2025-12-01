@@ -601,10 +601,10 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ## 📧 Contact
 
 **Your Name**
-- 📧 Email: your.email@example.com
-- 💼 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- 🐙 GitHub: [@yourusername](https://github.com/yourusername)
-- 🌐 Portfolio: [yourwebsite.com](https://yourwebsite.com)
+- 📧 Email: ImdataScientistSachin@gmail.com
+- 💼 LinkedIn: www.linkedin.com/in/sachin-paunikar-datascientists
+- 🐙 GitHub: [https://github.com/ImdataScientistSachin/-NLP-Tutorial-Collection]
+
 
 ---
 
@@ -620,9 +620,9 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## 📊 Project Stats
 
-![GitHub stars](https://img.shields.io/github/stars/yourusername/NLP?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/NLP?style=social)
-![GitHub watchers](https://img.shields.io/github/watchers/yourusername/NLP?style=social)
+![GitHub stars](https://img.shields.io/github/stars/ImdataScientistSachin/NLP?style=social)
+![GitHub forks](https://img.shields.io/github/forks/imdataScientistSachin/NLP?style=social)
+![GitHub watchers](https://img.shields.io/github/watchers/ImdataScientistSachin/NLP?style=social)
 
 ---
 
